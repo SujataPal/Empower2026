@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BITES Workshop 2026 - Home</title>
+  <title>EMPOWER Workshop 2026 - Home</title>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -11,17 +11,15 @@
       theme: {
         extend: {
           colors: {
-            primary: '#004080',      
-            secondary: '#0073e6',   
-            accent: '#f39c12',        
-            darkbg: '#020617',        
-            lightgray: '#f5f5f5'
+            primary: '#022d36',
+            secondary: '#3b82f6',
+            accent: '#10b981',
+            lightgray: '#f8fafc'
           }
         }
       }
     };
   </script>
-
 
   <style type="text/tailwindcss">
     @layer components {
@@ -31,36 +29,39 @@
       .active-tab {
         @apply bg-white text-primary pointer-events-none cursor-default shadow-md;
       }
-      
       .hero-overlay {
-        background: linear-gradient(180deg, rgba(0,64,128,0.2) 0%, rgba(2,6,23,0.95) 90%);
+        background: linear-gradient(
+          180deg,
+          rgba(0,0,0,0.25) 0%,
+          rgba(0,0,0,0.55) 100%
+        );
       }
     }
   </style>
 </head>
-<body class="bg-lightgray dark:bg-darkbg dark:text-white antialiased">
+
+<body class="bg-lightgray text-slate-800 antialiased">
   <div class="min-h-screen flex flex-col">
 
-
+    <!-- HEADER -->
     <header class="fixed top-0 inset-x-0 z-50">
-      <div class="mx-auto max-w-6xl mt-4 px-4 sm:px-6 lg:px-8">
-        <div class="backdrop-blur-md bg-primary/90 dark:bg-slate-900/80 border border-white/10 rounded-2xl shadow-lg">
-          <div class="flex items-center justify-between px-4 py-3 sm:px-6">
- 
+      <div class="mx-auto max-w-6xl mt-4 px-4">
+        <div class="backdrop-blur-md bg-primary/90 border border-white/10 rounded-2xl shadow-lg">
+          <div class="flex items-center justify-between px-4 py-3">
+
             <a href="index.html" class="flex items-center gap-2">
               <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-secondary to-accent flex items-center justify-center text-white font-bold text-lg shadow-md">
-                B
+                E
               </div>
               <div class="flex flex-col leading-tight">
                 <span class="text-white font-semibold text-lg tracking-wide">
-                  BITES 2026
+                  EMPOWER 2026
                 </span>
                 <span class="text-xs text-slate-200/80">
-                  Blockchain · IoT · Energy
+                  Energy-Efficient ML · Edge · Wireless
                 </span>
               </div>
             </a>
-
 
             <nav class="hidden md:flex items-center gap-4">
               <a href="index.html" class="nav-link active-tab">Home</a>
@@ -70,10 +71,8 @@
               <a href="venue.html" class="nav-link">Venue</a>
             </nav>
 
-
             <button id="mobileBtn" class="md:hidden text-slate-50 text-2xl">☰</button>
           </div>
-
 
           <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 px-4 pb-4 space-y-2 text-sm">
             <a href="index.html" class="block py-1.5 nav-link active-tab">Home</a>
@@ -89,109 +88,161 @@
     <script>
       const mobileBtn = document.getElementById('mobileBtn');
       const mobileMenu = document.getElementById('mobileMenu');
-      mobileBtn?.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
+      mobileBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
     </script>
 
-
-    <section class="relative w-full h-[600px] lg:h-[700px] bg-cover bg-center flex flex-col justify-end"
-             style="background-image: url('assets/background.png.webp');">
-      
-
+    <!-- HERO -->
+    <section
+      id="hero"
+      class="relative w-full h-[100px] lg:h-[700px] bg-cover bg-center flex flex-col justify-end"
+      style="background-image: url('assets/cambridge-uk.jpg');">
       <div class="absolute inset-0 hero-overlay"></div>
-
 
       <div class="relative z-10 w-full max-w-4xl mx-auto mb-12 px-6 text-center lg:text-left">
         <div class="bg-primary/95 backdrop-blur-sm p-8 md:p-12 rounded-t-lg shadow-2xl border-t-4 border-accent">
-          
+
           <h1 class="text-4xl md:text-5xl font-bold text-white mb-2">
-            BITES 2026
+            EMPOWER 2026
           </h1>
-          
+
           <p class="text-xl md:text-2xl text-slate-200 mb-6 font-light">
-            Blockchain, IoT, and Sustainable Energy for a Greener Future
+            Energy-Efficient Machine Learning for Performance-Optimized
+            Wireless and Edge Networks
           </p>
 
           <div class="flex flex-col md:flex-row gap-6 md:gap-12 text-white/90 text-sm md:text-base font-medium mb-8 border-t border-white/20 pt-6">
             <div>
               <span class="block text-xs text-accent uppercase tracking-wider mb-1">Location</span>
-              Brisbane, Australia
+              Cambridge, United Kingdom
             </div>
             <div>
               <span class="block text-xs text-accent uppercase tracking-wider mb-1">Dates</span>
-              1–5 June 2026
+              June 25–26, 2026 (TBA)
             </div>
             <div>
-              <span class="block text-xs text-accent uppercase tracking-wider mb-1">Host Event</span>
-              IEEE ICBC 2026
+              <span class="block text-xs text-accent uppercase tracking-wider mb-1">Co-located with</span>
+              ACM MobiSys 2026
             </div>
           </div>
 
-
-<div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-8">
-  <a href="call-for-papers.html" 
-     class="px-8 py-4 bg-accent hover:bg-orange-600 text-white font-semibold rounded-lg shadow-xl transition-all duration-300 transform hover:-translate-y-1 flex-1 max-w-xs text-center">
-    Call for Papers
-  </a>
-  <a href="submission.html" 
-     class="px-8 py-4 bg-white/10 hover:bg-white/20 border-2 border-white/40 text-white font-semibold rounded-lg shadow-lg backdrop-blur-sm transition-all duration-300 transform hover:-translate-y-1 flex-1 max-w-xs text-center">
-    Submission Links
-  </a>
-</div>
-
+          <div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-8">
+            <a href="call-for-papers.html"
+               class="px-8 py-4 bg-accent hover:bg-secondary text-white font-semibold rounded-lg shadow-xl transition-all transform hover:-translate-y-1 flex-1 max-w-xs text-center">
+              Call for Papers
+            </a>
+            <a href="submission.html"
+               class="px-8 py-4 bg-white/10 hover:bg-secondary/20 border-2 border-white/40 text-white font-semibold rounded-lg shadow-lg backdrop-blur-sm transition-all transform hover:-translate-y-1 flex-1 max-w-xs text-center">
+              Submission Links
+            </a>
+          </div>
 
         </div>
       </div>
     </section>
 
+    <!-- MAIN -->
+    <main class="flex-1 bg-lightgray pt-12 pb-20">
 
-    <main class="flex-1 bg-lightgray dark:bg-darkbg pt-12 pb-20">
-      
-
+      <!-- WELCOME -->
       <section class="max-w-5xl mx-auto px-6 mb-16 text-center md:text-left">
-        <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-4">
-          Welcome
-        </h2>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          The program committee is delighted to invite you to BITES 2026, a premier forum at the intersection of blockchain technologies, Internet of Things, and sustainable energy systems.
+        <h2 class="text-3xl font-bold text-primary mb-4">Welcome</h2>
+        <p class="text-gray-700 leading-relaxed mb-3 text-justify">
+          Mobile and wireless networks are rapidly evolving into highly heterogeneous ecosystems that span smartphones, wearables, autonomous devices, and dense edge infrastructures. At the same time, the deep integration of artificial intelligence into these systems has triggered an emerging AI compute–energy crisis, where the computational, thermal, and energy demands of modern models increasingly exceed the capabilities of resource-constrained mobile and edge hardware.
         </p>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed  mb-3 text-justify">
-          The workshop will be held on 1–5 June 2026 in conjunction with IEEE ICBC 2026 in Brisbane, Australia, bringing together researchers, practitioners, and industry experts.
+        <p class="text-gray-700 leading-relaxed mb-3 text-justify">
+          EMPOWER 2026 brings together the machine learning and mobile systems communities to address this challenge.
         </p>
       </section>
 
-
-      <section class="bg-white/50 dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800 backdrop-blur-sm">
+      <!-- AIM & SCOPE -->
+      <section class="bg-white/70 border-y border-slate-200 backdrop-blur-sm mb-16">
         <div class="max-w-5xl mx-auto px-6 py-12">
-          <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-6 text-justify">
-            Aim &amp; Scope
-          </h2>
-          <div class="space-y-4 text-gray-700 dark:text-gray-300 leading-relaxed  mb-3 text-justify">
-            <p>
-              Over the last two decades, network technologies and mobile data traffic have evolved rapidly, with global mobile data projected to continue growing significantly, driven by pervasive devices, high-speed connectivity, and data-intensive services.
-            </p>
-            <p>
-              While 5G deployments deliver higher data rates and improved throughput, open challenges in mobile edge computing, open and smart RAN, virtualization, and embedded AI continue to motivate innovative architectures and mechanisms.
-            </p>
-            <p>
-              BITES 2026 aims to provide a focused venue to discuss how blockchain, IoT, and sustainable energy technologies can jointly enable trustworthy, energy-aware, and scalable next-generation mobile Internet systems.
-            </p>
-          </div>
+          <h2 class="text-3xl font-bold text-primary mb-6">Aim &amp; Scope</h2>
+          <p class="text-gray-700 leading-relaxed text-justify">
+            EMPOWER 2026 bridges the gap between the machine learning community and the mobile systems community. We explore the full lifecycle of mobile intelligence, from AI for Networks to Systems for AI, spanning algorithmic innovation to real-world deployment.
+          </p>
         </div>
       </section>
+
+      <!-- IMPORTANT DATES -->
+      <section class="max-w-5xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-primary mb-6">
+          Important Dates
+        </h2>
+
+        <div class="overflow-x-auto">
+          <table class="w-full border border-slate-200 bg-white rounded-lg shadow-sm">
+            <thead class="bg-slate-100">
+              <tr>
+                <th class="text-left px-4 py-3 font-semibold text-primary">Event</th>
+                <th class="text-left px-4 py-3 font-semibold text-primary">Date</th>
+              </tr>
+            </thead>
+            <tbody class="text-gray-700">
+              <tr class="border-t">
+                <td class="px-4 py-3">Submission Deadline</td>
+                <td class="px-4 py-3">April 02, 2026 (AoE)</td>
+              </tr>
+              <tr class="border-t">
+                <td class="px-4 py-3">Notification of Acceptance</td>
+                <td class="px-4 py-3">April 20, 2026 (AoE)</td>
+              </tr>
+              <tr class="border-t">
+                <td class="px-4 py-3">Camera-Ready Deadline</td>
+                <td class="px-4 py-3">April 27, 2026 (AoE)</td>
+              </tr>
+              <tr class="border-t">
+                <td class="px-4 py-3">Workshop Date</td>
+                <td class="px-4 py-3">June 25/26, 2026 (TBC)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="text-sm text-gray-500 mt-3">
+          (AoE = Anywhere on Earth)
+        </p>
+
+        <!-- MAIN CONFERENCE LINK -->
+        <div class="mt-6">
+          <a
+            href="https://sigmobile.org/mobisys/2026/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 text-secondary font-semibold underline hover:text-accent transition"
+          >
+            Go to main conference website
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
     </main>
 
-]
-    <footer class="bg-darkbg text-slate-300 text-sm py-8 border-t border-white/10">
-      <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p>
-          &copy; 2026 BITES Workshop. All rights reserved.
-        </p>
-      
+    <!-- FOOTER -->
+    <footer class="bg-primary text-slate-200 text-sm py-8 border-t border-white/10">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        &copy; 2026 EMPOWER Workshop. All rights reserved.
       </div>
     </footer>
 
   </div>
+
+  <script>
+    async function setBackgroundByLocation() {
+      try {
+        const res = await fetch("https://ipapi.co/json/");
+        const data = await res.json();
+        const city = (data.city || "").toLowerCase();
+        const country = (data.country_name || "").toLowerCase();
+        if (city.includes("cambridge") && country.includes("united kingdom")) {
+          document.getElementById("hero").style.backgroundImage =
+            "url('assets/cambridge-uk.jpg')";
+        }
+      } catch {}
+    }
+    setBackgroundByLocation();
+  </script>
+
 </body>
 </html>

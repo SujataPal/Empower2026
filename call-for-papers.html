@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BITES Workshop 2026 - Home</title>
+  <title>EMPOWER Workshop 2026 - Call for Papers</title>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -11,17 +11,15 @@
       theme: {
         extend: {
           colors: {
-            primary: '#004080',       
-            secondary: '#0073e6',     
-            accent: '#f39c12',       
-            darkbg: '#020617',       
-            lightgray: '#f5f5f5'
+            primary: '#1f2937',
+            secondary: '#3b82f6',
+            accent: '#10b981',
+            lightgray: '#f8fafc'
           }
         }
       }
     };
   </script>
-
 
   <style type="text/tailwindcss">
     @layer components {
@@ -31,35 +29,39 @@
       .active-tab {
         @apply bg-white text-primary pointer-events-none cursor-default shadow-md;
       }
-
       .hero-overlay {
-        background: linear-gradient(180deg, rgba(0,64,128,0.2) 0%, rgba(2,6,23,0.95) 90%);
+        background: linear-gradient(
+          180deg,
+          rgba(0,0,0,0.25) 0%,
+          rgba(0,0,0,0.55) 100%
+        );
       }
     }
   </style>
 </head>
-<body class="bg-lightgray dark:bg-darkbg dark:text-white antialiased">
+
+<body class="bg-lightgray text-slate-800 antialiased">
   <div class="min-h-screen flex flex-col">
 
+    <!-- HEADER -->
     <header class="fixed top-0 inset-x-0 z-50">
-      <div class="mx-auto max-w-6xl mt-4 px-4 sm:px-6 lg:px-8">
-        <div class="backdrop-blur-md bg-primary/90 dark:bg-slate-900/80 border border-white/10 rounded-2xl shadow-lg">
-          <div class="flex items-center justify-between px-4 py-3 sm:px-6">
+      <div class="mx-auto max-w-6xl mt-4 px-4">
+        <div class="backdrop-blur-md bg-primary/90 border border-white/10 rounded-2xl shadow-lg">
+          <div class="flex items-center justify-between px-4 py-3">
 
             <a href="index.html" class="flex items-center gap-2">
               <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-secondary to-accent flex items-center justify-center text-white font-bold text-lg shadow-md">
-                B
+                E
               </div>
               <div class="flex flex-col leading-tight">
                 <span class="text-white font-semibold text-lg tracking-wide">
-                  BITES 2026
+                  EMPOWER 2026
                 </span>
                 <span class="text-xs text-slate-200/80">
-                  Blockchain · IoT · Energy
+                  Energy-Efficient ML · Edge · Wireless
                 </span>
               </div>
             </a>
-
 
             <nav class="hidden md:flex items-center gap-4">
               <a href="index.html" class="nav-link">Home</a>
@@ -71,7 +73,6 @@
 
             <button id="mobileBtn" class="md:hidden text-slate-50 text-2xl">☰</button>
           </div>
-
 
           <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 px-4 pb-4 space-y-2 text-sm">
             <a href="index.html" class="block py-1.5 nav-link">Home</a>
@@ -87,125 +88,101 @@
     <script>
       const mobileBtn = document.getElementById('mobileBtn');
       const mobileMenu = document.getElementById('mobileMenu');
-      mobileBtn?.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
+      mobileBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
     </script>
 
-
-<section class="relative w-full h-[600px] lg:h-[700px] bg-cover flex flex-col justify-center"
-         style="background-image: url('assets/background.png.webp'); background-position: center top;">
-  
-
-  <div class="absolute inset-0 hero-overlay"></div>
-
-
-  <div class="relative z-10 w-full max-w-3xl mx-auto px-6 text-center lg:text-left -mt-16">
-    <div class="bg-primary/95 backdrop-blur-sm p-8 rounded-lg shadow-2xl border-t-4 border-accent">
-      
-      <h1 class="text-3xl md:text-4xl font-bold text-white mb-2">
-        BITES 2026
-      </h1>
-      
-      <p class="text-lg md:text-xl text-slate-200 mb-6 font-light">
-        Blockchain, IoT, and Sustainable Energy for a Greener Future
-      </p>
-
-      <div class="flex flex-col md:flex-row gap-6 md:gap-12 text-white/90 text-sm font-medium mb-8 border-t border-white/20 pt-6">
-        <div>
-          <span class="block text-xs text-accent uppercase tracking-wider mb-1">Location</span>
-          Brisbane, Australia
-        </div>
-        <div>
-          <span class="block text-xs text-accent uppercase tracking-wider mb-1">Dates</span>
-          1–5 June 2026
-        </div>
-        <div>
-          <span class="block text-xs text-accent uppercase tracking-wider mb-1">Host Event</span>
-          IEEE ICBC 2026
-        </div>
+    <!-- HERO -->
+    <section
+      class="relative w-full h-[300px] bg-cover bg-center flex items-end"
+      style="background-image: url('assets/cambridge-uk.jpg');">
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="relative z-10 w-full max-w-5xl mx-auto px-6 pb-8">
+        <h1 class="text-4xl font-bold text-white">
+          Call for Papers
+        </h1>
       </div>
+    </section>
 
-    </div>
-  </div>
-</section>
+    <!-- MAIN -->
+    <main class="flex-1 bg-lightgray pt-12 pb-20">
 
-
-
-
-    <main class="flex-1 bg-lightgray dark:bg-darkbg pt-0 pb-20">
-      
-
-  <section class="max-w-5xl mx-auto px-6 mb-16 text-center md:text-left -mt-8 relative z-20">
-    <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-4">
-      Call for Papers
-    </h2>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          The last two decades have witnessed an extremely fast evolution of network technologies and a steep growth in mobile data traffic. According to the latest edition of the Cisco Visual Networking Index (VNI), global mobile data traffic is projected to increase nearly threefold from 2020 to 2025, reaching 184 exabytes per month by 2025. This growth is being fueled by factors such as the proliferation of mobile devices, the increasing availability of high-speed mobile networks, and the growing adoption of data-intensive mobile applications. Meanwhile, the integration of AI-driven technologies, including large models and foundation models, is significantly enhancing the intelligence and adaptability of networked systems, offering new opportunities for research innovation and development.
+      <section class="max-w-5xl mx-auto px-6 mb-12">
+        <p class="text-gray-700 leading-relaxed text-justify mb-4 font-medium">
+          EMPOWER 2026 bridges the gap between the machine learning community
+          and the mobile systems community.
         </p>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          Globally, 5G network deployment is rapidly moving from trials to early commercialization, promising higher data speeds, lower latency, and improved throughput to support more simultaneous connections without disruptions. However, several challenges remain unresolved, driving further research efforts. Emerging applications are pushing quality-of-service requirements to extreme levels, while mobile edge computing faces challenges in handling user mobility in highly dynamic environments. Additionally, the adoption of open and intelligent network architectures is enabling greater flexibility and interoperability. Large-scale AI models are increasingly being integrated into mobile networks, enhancing decision-making, optimizing resource allocation, and enabling predictive analytics. These developments highlight the need for in-depth research on next-generation mobile Internet architectures, leveraging AI-native solutions to address scalability, efficiency, and intelligent service provisioning.
+
+        <p class="text-gray-700 leading-relaxed text-justify mb-4">
+          Mobile and wireless networks are evolving toward highly heterogeneous
+          ecosystems, encompassing smartphones, wearables, and dense edge
+          infrastructures. Simultaneously, the integration of AI into these
+          systems has triggered an <em>AI Compute–Energy Crisis</em>, where the
+          demands of modern models often exceed the thermal and energy limits
+          of constrained hardware.
         </p>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          The MobiArch 2025 workshop will focus on the technical architecture issues for next-generation mobile Internet, to tackle the aforementioned challenges. MobiArch 2025 welcomes submissions from both researchers and practitioners from academia and industry that explore the latest developments in mobile communication technologies and architectures. In addition, we encourage work-in-progress and position papers that describe highly original ideas, present new directions, or have the potential to generate insightful, provocative discussion at the workshop.
+
+        <p class="text-gray-700 leading-relaxed text-justify">
+          We explore the full lifecycle of mobile intelligence. We solicit
+          contributions that span the spectrum from algorithmic innovations
+          to real-world system deployments, organized into two distinct tracks.
         </p>
       </section>
 
+      <section class="max-w-5xl mx-auto px-6 mb-12">
+        <h2 class="text-3xl font-bold text-primary mb-6">
+          Workshop Tracks
+        </h2>
 
-<section class="max-w-5xl mx-auto px-6 py-12">
-  <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-6">
-    Topics of Interest
-  </h2>
-  
-  <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-6 font-medium">
-    Key research topics include but are not limited to:
-  </p>
+        <p class="text-gray-700 mb-6">
+          To address the diverse challenges of the AI–Mobile ecosystem,
+          EMPOWER 2026 welcomes submissions under two main tracks:
+        </p>
 
-  <ul class="grid md:grid-cols-2 gap-x-12 gap-y-3 list-disc pl-5 text-gray-700 dark:text-gray-300 leading-relaxed marker:text-accent">
-    <li>6G and AI-Enhanced Wireless Networks</li>
-    <li>Cloud-Edge-Device Collaboration for Future Mobile Systems</li>
-    <li>Digital Twins and Virtualized Architectures in Mobile Networks</li>
-    <li>Collaborative Intelligence and Federated Learning for Mobile Systems</li>
-    <li>Cyber-Physical Integration in Next-Generation Wireless Networks</li>
-    <li>Privacy-Preserving Technologies, Blockchain, and Decentralized Security</li>
-    <li>Immersive AR/VR and Extended Reality (XR) over Mobile Networks</li>
-    <li>Sustainable, Green, and Energy-Efficient Mobile Networking</li>
-    <li>Quantum-Secured and Ultra-Reliable Communication for Mobile Systems</li>
-    <li>Trustworthy, Robust, and Explainable AI in Wireless Communications</li>
-    <li>Edge AI, Real-Time Decision Making, and Autonomous Network Optimization</li>
-    <li>QoS/QoE Optimization for AI-Driven and Next-Gen Mobile Services</li>
-    <li>Scalable Large Model Deployment and Optimization in Mobile Networks</li>
-    <li>Emerging Applications and Services in Intelligent Mobile Networks</li>
-  </ul>
-</section>
+        <!-- TRACK 1 -->
+        <div class="mb-10">
+          <h3 class="text-2xl font-semibold text-primary mb-3">
+            Track 1: AI for Networks
+          </h3>
+          <p class="text-gray-700 mb-4 text-justify">
+            Focusing on scalable, trustworthy intelligence to optimize
+            non-stationary network conditions and next-generation connectivity.
+          </p>
 
+          <ul class="list-disc pl-6 space-y-2 text-gray-700 marker:text-accent">
+            <li>AI-native 6G and edge architectures</li>
+            <li>Trustworthy network operations and automation</li>
+            <li>Intelligent spectrum management</li>
+            <li>AI for network security and resilience</li>
+          </ul>
+        </div>
 
+        <!-- TRACK 2 -->
+        <div>
+          <h3 class="text-2xl font-semibold text-primary mb-3">
+            Track 2: Systems for AI
+          </h3>
+          <p class="text-gray-700 mb-4 text-justify">
+            Focusing on lightweight architectures, brain-inspired computing,
+            and intelligent AI workload scheduling to make intelligence
+            viable on the edge.
+          </p>
 
-
-
-<section class="max-w-5xl mx-auto px-6 py-12">
-  <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-6">
-    Important Dates
-  </h2>
-
-  <ul class="space-y-3 list-disc pl-5 text-gray-700 dark:text-gray-300 leading-relaxed marker:text-accent">
-    <li>Deadline for submissions: July 25, 2025 (CEST)</li>
-    <li>Notification of acceptance: September 6, 2025 (CEST)</li>
-    <li>Camera-ready version due: September 12, 2025 (CEST)</li>
-    <li>MobiArch Workshop Date: November 8, 2025</li>
-  </ul>
-</section>
-
+          <ul class="list-disc pl-6 space-y-2 text-gray-700 marker:text-accent">
+            <li>On-device Generative AI (GenAI)</li>
+            <li>Model compression and quantization</li>
+            <li>Brain-inspired computing and neuromorphic systems</li>
+            <li>Energy-efficient AI workload scheduling</li>
+            <li>Thermal-aware mobile computing</li>
+          </ul>
+        </div>
+      </section>
 
     </main>
 
-
-    <footer class="bg-darkbg text-slate-300 text-sm py-8 border-t border-white/10">
-      <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p>
-          &copy; 2026 BITES Workshop. All rights reserved.
-        </p>
-
+    <!-- FOOTER -->
+    <footer class="bg-primary text-slate-200 text-sm py-8 border-t border-white/10">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        &copy; 2026 EMPOWER Workshop. All rights reserved.
       </div>
     </footer>
 

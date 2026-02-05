@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BITES Workshop 2026 - Home</title>
+  <title>EMPOWER Workshop 2026 - Committees</title>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -11,17 +11,15 @@
       theme: {
         extend: {
           colors: {
-            primary: '#004080',       
-            secondary: '#0073e6',    
-            accent: '#f39c12',        
-            darkbg: '#020617',        
-            lightgray: '#f5f5f5'
+            primary: '#1f2937',
+            secondary: '#3b82f6',
+            accent: '#10b981',
+            lightgray: '#f8fafc'
           }
         }
       }
     };
   </script>
-
 
   <style type="text/tailwindcss">
     @layer components {
@@ -31,37 +29,40 @@
       .active-tab {
         @apply bg-white text-primary pointer-events-none cursor-default shadow-md;
       }
-
       .hero-overlay {
-        background: linear-gradient(180deg, rgba(0,64,128,0.2) 0%, rgba(2,6,23,0.95) 90%);
+        background: linear-gradient(
+          180deg,
+          rgba(0,0,0,0.25) 0%,
+          rgba(0,0,0,0.55) 100%
+        );
       }
     }
   </style>
 </head>
-<body class="bg-lightgray dark:bg-darkbg dark:text-white antialiased">
+
+<body class="bg-lightgray text-slate-800 antialiased">
   <div class="min-h-screen flex flex-col">
 
-
+    <!-- HEADER -->
     <header class="fixed top-0 inset-x-0 z-50">
-      <div class="mx-auto max-w-6xl mt-4 px-4 sm:px-6 lg:px-8">
-        <div class="backdrop-blur-md bg-primary/90 dark:bg-slate-900/80 border border-white/10 rounded-2xl shadow-lg">
-          <div class="flex items-center justify-between px-4 py-3 sm:px-6">
+      <div class="mx-auto max-w-6xl mt-4 px-4">
+        <div class="backdrop-blur-md bg-primary/90 border border-white/10 rounded-2xl shadow-lg">
+          <div class="flex items-center justify-between px-4 py-3">
 
             <a href="index.html" class="flex items-center gap-2">
               <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-secondary to-accent flex items-center justify-center text-white font-bold text-lg shadow-md">
-                B
+                E
               </div>
               <div class="flex flex-col leading-tight">
                 <span class="text-white font-semibold text-lg tracking-wide">
-                  BITES 2026
+                  EMPOWER 2026
                 </span>
                 <span class="text-xs text-slate-200/80">
-                  Blockchain · IoT · Energy
+                  Energy-Efficient ML · Edge · Wireless
                 </span>
               </div>
             </a>
 
-  
             <nav class="hidden md:flex items-center gap-4">
               <a href="index.html" class="nav-link">Home</a>
               <a href="call-for-papers.html" class="nav-link">Call for Papers</a>
@@ -70,10 +71,8 @@
               <a href="venue.html" class="nav-link">Venue</a>
             </nav>
 
-
             <button id="mobileBtn" class="md:hidden text-slate-50 text-2xl">☰</button>
           </div>
-
 
           <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 px-4 pb-4 space-y-2 text-sm">
             <a href="index.html" class="block py-1.5 nav-link">Home</a>
@@ -89,111 +88,50 @@
     <script>
       const mobileBtn = document.getElementById('mobileBtn');
       const mobileMenu = document.getElementById('mobileMenu');
-      mobileBtn?.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
+      mobileBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
     </script>
 
-
-<section class="relative w-full h-[600px] lg:h-[700px] bg-cover flex flex-col justify-center"
-         style="background-image: url('assets/background.png.webp'); background-position: center top;">
-  
-
-  <div class="absolute inset-0 hero-overlay"></div>
-
-
-  <div class="relative z-10 w-full max-w-3xl mx-auto px-6 text-center lg:text-left -mt-16">
-    <div class="bg-primary/95 backdrop-blur-sm p-8 rounded-lg shadow-2xl border-t-4 border-accent">
-      
-      <h1 class="text-3xl md:text-4xl font-bold text-white mb-2">
-        BITES 2026
-      </h1>
-      
-      <p class="text-lg md:text-xl text-slate-200 mb-6 font-light">
-        Blockchain, IoT, and Sustainable Energy for a Greener Future
-      </p>
-
-      <div class="flex flex-col md:flex-row gap-6 md:gap-12 text-white/90 text-sm font-medium mb-8 border-t border-white/20 pt-6">
-        <div>
-          <span class="block text-xs text-accent uppercase tracking-wider mb-1">Location</span>
-          Brisbane, Australia
-        </div>
-        <div>
-          <span class="block text-xs text-accent uppercase tracking-wider mb-1">Dates</span>
-          1–5 June 2026
-        </div>
-        <div>
-          <span class="block text-xs text-accent uppercase tracking-wider mb-1">Host Event</span>
-          IEEE ICBC 2026
-        </div>
+    <!-- HERO (SAME HEIGHT / IMAGE AS INDEX) -->
+    <section
+      class="relative w-full h-[300px] bg-cover bg-center flex items-end"
+      style="background-image: url('assets/cambridge-uk.jpg');">
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="relative z-10 w-full max-w-5xl mx-auto px-6 pb-8">
+        <h1 class="text-4xl font-bold text-white">
+          Committees
+        </h1>
       </div>
+    </section>
 
-    </div>
-  </div>
-</section>
+    <!-- MAIN -->
+    <main class="flex-1 bg-lightgray pt-12 pb-20">
 
+      <section class="max-w-5xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-primary mb-6 text-center">
+          Workshop Chairs
+        </h2>
 
-
- 
-    <main class="flex-1 bg-lightgray dark:bg-darkbg pt-0 pb-20">
- 
-  <section class="max-w-5xl mx-auto px-6 mb-16 text-center md:text-left -mt-8 relative z-20">
-    <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-4">
-      Workshop Co-Chairs
-    </h2>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          Prof. Stephan Sigg (stephan.sigg@aalto.fi) (M:04, PhD:08) is a Professor at Aalto University in the Department of Information and Communications Engineering. With a background in the design, analysis and optimisation of algorithms for distributed and ubiquitous systems, he focuses on sensing systems for environmental perception and Usable Security. His work covers proactive computing, distributed adaptive beamforming, context-based secure key generation and device-free passive activity recognition. Prof. Sigg is an editorial board member of the Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), the ACM Transactions on the Internet of Things, and IEEE Transactions on Mobile Computing. He has served on the organizing and technical committees of numerous prestigious conferences including IEEE PerCom, ACM Ubicomp, IEEE ICDCS.
-        </p>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          Prof. Kien Nguyen (nguyen@chiba-u.jp) (Ph.D.:12) is an Associate Professor at Chiba University, affiliated with the Institute for Advanced Academic Research and the Graduate School of Informatics. He received his Ph.D. in Informatics from the Graduate University for Advanced Studies, Japan. Prior to joining Chiba University in 2018, he was a researcher at the National Institute of Information and Communications Technology (NICT), Japan, from 2014 to 2018. His research interests lie in networking and distributed systems, with a focus on Internet architecture, communication protocols, Internet of Things (IoT) technologies, and distributed ledger technologies. He is an Associate Editor of Computer Communications and has served on the steering, organizing, or technical program committees of numerous international conferences, including IEEE GLOBECOM, IEEE ICC, and IEEE VTC.
-        </p>
-        <p class="text-gray-700 dark:text-gray-300 leading-relaxed mb-3 text-justify">
-          Prof. Kien Nguyen (nguyen@chiba-u.jp) (Ph.D.:12) is an Associate Professor at Chiba University, affiliated with the Institute for Advanced Academic Research and the Graduate School of Informatics. He received his Ph.D. in Informatics from the Graduate University for Advanced Studies, Japan. Prior to joining Chiba University in 2018, he was a researcher at the National Institute of Information and Communications Technology (NICT), Japan, from 2014 to 2018. His research interests lie in networking and distributed systems, with a focus on Internet architecture, communication protocols, Internet of Things (IoT) technologies, and distributed ledger technologies. He is an Associate Editor of Computer Communications and has served on the steering, organizing, or technical program committees of numerous international conferences, including IEEE GLOBECOM, IEEE ICC, and IEEE VTC.
-        </p>
+        <ul class="space-y-3 list-disc pl-6 text-gray-700 leading-relaxed marker:text-accent">
+          <li>Matteo Mendula – Centre Tecnològic de Telecomunicacions de Catalunya (CTTC)</li>
+          <li>Lintao Ye – Huazhong University of Science and Technology (HUST)</li>
+          <li>Paolo Dini – Centre Tecnològic de Telecomunicacions de Catalunya (CTTC)</li>
+          <li>Gustavo de Veciana – The University of Texas at Austin</li>
+          <li>Carla Fabiana Chiasserini – Politecnico di Torino</li>
+          <li>Sujata Pal – Indian Institute of Technology Ropar</li>
+          <li>Vidushi Agarwal – University of Guelph, Canada</li>
+          <li>Omer Rana – Cardiff University</li>
+          <li>Sushmita Ruj – UNSW, Sydney</li>
+          <li>Balaji Palanisamy – University of Pittsburgh</li>
+          <li>Nitin Auluck – Indian Institute of Technology Ropar</li>
+        </ul>
       </section>
-
-
-
-<section class="max-w-5xl mx-auto px-6 py-12">
-  <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-6">
-    Steering Committe
-  </h2>
-
-  <ul class="space-y-3 list-disc pl-5 text-gray-700 dark:text-gray-300 leading-relaxed marker:text-accent">
-    <li>Jon Crowcroft, University of Cambridge, UK</li>
-    <li>Xiaoming Fu, University of Goettingen, Germany</li>
-    <li>Katherine Guo, Nokia Bell Labs Research, USA</li>
-    <li>Jianhua He, University of Essex, UK</li>
-    <li>Kai Li, CISTER Research Center, Portugal</li>
-    <li>Michele Nogueira, Federal Univ. of Parana, Brazil</li>
-    <li>Stefano Secci, Cnam, Paris, France</li>
-  </ul>
-</section>
-
-
-
-<section class="max-w-5xl mx-auto px-6 py-12">
-  <h2 class="text-3xl font-bold text-primary dark:text-sky-300 mb-6">
-    Technical Program Committee
-  </h2>
-
-  <ul class="space-y-3 list-disc pl-5 text-gray-700 dark:text-gray-300 leading-relaxed marker:text-accent">
-    <li>abc</li>
-    <li>Ximany</li>
-    <li>KaA</li>
-
-  </ul>
-</section>
 
     </main>
 
-
-    <footer class="bg-darkbg text-slate-300 text-sm py-8 border-t border-white/10">
-      <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p>
-          &copy; 2026 BITES Workshop. All rights reserved.
-        </p>
-        
+    <!-- FOOTER -->
+    <footer class="bg-primary text-slate-200 text-sm py-8 border-t border-white/10">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        &copy; 2026 EMPOWER Workshop. All rights reserved.
       </div>
     </footer>
 
